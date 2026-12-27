@@ -1,0 +1,3 @@
+*.slx binary
+*.png binary
+*.m text eol=lf

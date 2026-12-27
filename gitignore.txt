@@ -1,0 +1,12 @@
+slprj/
+*.slxc
+*.slx.*
+*.asv
+*.mat
+*.zip
+*_ert_rtw/
+codegen/
+.env
+.vscode/
+.DS_Store
+Thumbs.db
